@@ -1,0 +1,5 @@
+grn_no,po_no,item,received_qty,rejected_qty
+G-1,PO-101,Cement OPC 53,600,20
+G-2,PO-102,TMT 12mm,10000,0
+G-3,PO-102,TMT 16mm,9000,0
+G-4,PO-103,20mm aggregate,200,0

@@ -1,0 +1,27 @@
+# 100 Days, 100 Tools
+
+One small, working tool every day for procurement, construction billing and project control.
+
+**Progress: 1 of 100** `░░░░░░░░░░░░░░░░░░░░`
+
+| Day | Tool | What it does | Area |
+|---:|---|---|---|
+| 1 | [Three-Way Invoice Match](day-001-three-way-match/) | Matches vendor invoices with the PO and goods receipt, and works out what is safe to pay | Accounts payable |
+
+## Try one
+
+You only need Python 3.10 or newer. Every tool runs on its own sample data with nothing to install:
+
+```bash
+git clone https://github.com/zyronofc/100-days-100-tools.git
+cd 100-days-100-tools/day-001-three-way-match
+python three_way_match.py
+```
+
+Each folder has the tool, sample CSV files, tests and a short README. To run all the tests, use `pip install pytest` and then `pytest`.
+
+All vendors, projects and figures are made up for demonstration.
+
+## About
+
+Built by **Darshan Harish Bhandary**, Procurement Analyst in Bengaluru. More work: [portfolio](https://zyronofc.pages.dev) · [LinkedIn](https://www.linkedin.com/in/zyronofc) · [GitHub](https://github.com/zyronofc)
