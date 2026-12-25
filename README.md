@@ -2,7 +2,10 @@
 
 One small, working tool every day for procurement, construction billing and project control.
 
-**Progress: 1 of 100** `░░░░░░░░░░░░░░░░░░░░`
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/progress-compact.svg">
+  <img alt="Progress: day 1 of 100" src="assets/progress-wide.svg" width="100%">
+</picture>
 
 | Day | Tool | What it does | Area |
 |---:|---|---|---|
