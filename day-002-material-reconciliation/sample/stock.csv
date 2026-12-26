@@ -1,0 +1,4 @@
+material,unit,opening,received,closing,wastage_pct,recovery_rate
+Cement,bag,240,3150,95,3,390
+TMT steel,kg,3200,41500,3900,4,64
+Sand,cum,20,215,24,10,1900

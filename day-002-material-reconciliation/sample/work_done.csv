@@ -1,0 +1,6 @@
+item,work_qty,material,per_unit
+M25 concrete,420,Cement,6.8
+Brick masonry,160,Cement,1.3
+M25 concrete,420,TMT steel,95
+M25 concrete,420,Sand,0.45
+Brick masonry,160,Sand,0.28
