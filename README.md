@@ -4,7 +4,7 @@ One small, working tool every day for procurement, construction billing and proj
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/progress-compact.svg">
-  <img alt="Progress: day 3 of 100" src="assets/progress-wide.svg" width="100%">
+  <img alt="Progress: day 4 of 100" src="assets/progress-wide.svg" width="100%">
 </picture>
 
 | Day | Tool | What it does | Area |
@@ -12,6 +12,7 @@ One small, working tool every day for procurement, construction billing and proj
 | 1 | [Three-Way Invoice Match](day-001-three-way-match/) | Matches vendor invoices with the PO and goods receipt, and works out what is safe to pay | Accounts payable |
 | 2 | [Site Material Reconciliation](day-002-material-reconciliation/) | Compares cement and steel used on site with what the work should have needed, and prices the excess | Site control |
 | 3 | [Price Escalation Calculator](day-003-price-escalation/) | Works out price adjustment on running bills from index movements | Contracts |
+| 4 | [MSME Payment Tracker](day-004-msme-payment-tracker/) | Finds small-vendor invoices past the 45-day limit and estimates the interest due | Accounts payable |
 
 ## Try one
 
@@ -19,8 +20,8 @@ You only need Python 3.10 or newer. Every tool runs on its own sample data with 
 
 ```bash
 git clone https://github.com/zyronofc/100-days-100-tools.git
-cd 100-days-100-tools/day-003-price-escalation
-python price_escalation.py
+cd 100-days-100-tools/day-004-msme-payment-tracker
+python msme_payment_tracker.py
 ```
 
 Each folder has the tool, sample CSV files, tests and a short README. To run all the tests, use `pip install pytest` and then `pytest`.
