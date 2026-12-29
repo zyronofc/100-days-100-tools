@@ -1,0 +1,13 @@
+item,kind,resource,qty,rate
+M25 concrete,material,Cement (bag),68,390
+M25 concrete,material,Sand (cum),4.5,1900
+M25 concrete,material,20mm aggregate (cum),8.4,1450
+M25 concrete,labour,Mason (day),1.5,950
+M25 concrete,labour,Helper (day),12,650
+M25 concrete,machinery,Mixer (day),1,1800
+M25 concrete,machinery,Vibrator (day),1,600
+Brick masonry 230mm,material,Bricks (no),5000,8.5
+Brick masonry 230mm,material,Cement (bag),13,390
+Brick masonry 230mm,material,Sand (cum),2.8,1900
+Brick masonry 230mm,labour,Mason (day),8,950
+Brick masonry 230mm,labour,Helper (day),12,650
