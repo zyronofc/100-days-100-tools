@@ -1,0 +1,5 @@
+vendor,basic_rate,discount_pct,freight_total,gst_pct,gst_credit,credit_days
+Beta Steel,56.80,0,62000,18,yes,0
+Orion Metals,58.90,2,0,18,yes,45
+Sahyadri Traders,57.50,0,18000,18,no,30
+Unity Rolling,59.20,1.5,0,18,yes,15
