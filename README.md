@@ -4,7 +4,7 @@ One small, working tool every day for procurement, construction billing and proj
 
 <picture>
   <source media="(max-width: 767px)" srcset="assets/progress-compact.svg">
-  <img alt="Progress: day 8 of 100" src="assets/progress-wide.svg" width="100%">
+  <img alt="Progress: day 9 of 100" src="assets/progress-wide.svg" width="100%">
 </picture>
 
 | Day | Tool | What it does | Area |
@@ -17,6 +17,7 @@ One small, working tool every day for procurement, construction billing and proj
 | 6 | [Bar Bending Schedule](day-006-bar-bending-schedule/) | Turns bar shapes into cutting lengths and steel weight by diameter | Quantity surveying |
 | 7 | [Landed Cost Comparison](day-007-landed-cost-comparison/) | Compares quotations on true landed cost, including freight, tax credit and credit period | Sourcing |
 | 8 | [Steel Cutting Optimiser](day-008-steel-cutting-optimiser/) | Plans cuts from 12 m bars to reduce offcut waste | Quantity surveying |
+| 9 | [Reorder Point Planner](day-009-reorder-point/) | Sets reorder level and safety stock from usage and lead time | Inventory |
 
 ## Try one
 
@@ -24,8 +25,8 @@ You only need Python 3.10 or newer. Every tool runs on its own sample data with 
 
 ```bash
 git clone https://github.com/zyronofc/100-days-100-tools.git
-cd 100-days-100-tools/day-008-steel-cutting-optimiser
-python steel_cutting_optimiser.py
+cd 100-days-100-tools/day-009-reorder-point
+python reorder_point.py
 ```
 
 Each folder has the tool, sample CSV files, tests and a short README. To run all the tests, use `pip install pytest` and then `pytest`.
